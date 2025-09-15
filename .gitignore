@@ -1,0 +1,47 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# 👉 Dependencies
+/node_modules
+/vercel.json
+
+
+# 👉 Lock files
+package-lock.json
+pnpm-lock.yaml
+
+# 👉 Next.js build output
+/.next/
+/out/
+/build
+
+# 👉 Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# 👉 Environment variables
+.env
+.env.local
+.env.production
+.env.development
+
+# 👉 Vercel deployment folder
+.vercel
+
+# 👉 TypeScript build artifacts
+*.tsbuildinfo
+next-env.d.ts
+
+# 👉 Editor settings
+.vscode/
+.idea/
+
+# 👉 System files
+.DS_Store
+Thumbs.db
+
+# 👉 Misc
+*.swp
+*.bak
+*.tmp
